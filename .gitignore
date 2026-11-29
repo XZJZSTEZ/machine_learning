@@ -1,0 +1,10 @@
+# IDE - PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
